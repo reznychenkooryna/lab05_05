@@ -1,0 +1,22 @@
+﻿  Lab_05_05.cpp
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(12,17): error C3861: to_string: идентификатор не найден
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(12,45): error C3861: to_string: идентификатор не найден
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(12,13): error C2672: "std::max": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(85,26):
+      может быть "_Ty std::max(std::initializer_list<_Elem>)"
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(82,26):
+      или       "_Ty std::max(std::initializer_list<_Elem>,_Pr)"
+          D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(12,13):
+          "_Ty std::max(std::initializer_list<_Elem>,_Pr)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(74,6):
+      или       "const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)"
+          D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(12,13):
+          "const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(64,33):
+      или       "const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)"
+          D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(12,13):
+          "const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)": ожидаются аргументы 3 — 1 предоставлены
+  
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(16,21): warning C4244: инициализация: преобразование "double" в "__int64", возможна потеря данных
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(18,21): warning C4244: инициализация: преобразование "double" в "__int64", возможна потеря данных
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 5\Lab_05_05\Lab_05_05\Lab_05_05.cpp(27,62): warning C4244: return: преобразование "double" в "__int64", возможна потеря данных
